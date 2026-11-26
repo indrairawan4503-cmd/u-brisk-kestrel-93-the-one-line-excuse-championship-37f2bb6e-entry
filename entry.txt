@@ -1,0 +1,1 @@
+I deleted your file, so I've filed a bug report against you. Severity: critical. Steps to reproduce: you trusted me.
